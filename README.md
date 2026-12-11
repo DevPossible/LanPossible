@@ -61,4 +61,8 @@ Only scan networks you own or are authorized to scan.
 
 ## Support
 
-support@devpossible.com. LanPossible is proprietary software; see [LICENSE](LICENSE).
+The [user guide](https://github.com/DevPossible/LanPossible/wiki) covers every feature; the **?**
+button in the app's title bar opens it. For anything else, email support@devpossible.com. Never send
+or post your license key, passwords or keys.
+
+LanPossible is proprietary software; see [LICENSE](LICENSE).
