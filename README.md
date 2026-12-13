@@ -25,6 +25,9 @@ Check a download against `SHA256SUMS`. The desktop app tells you when a newer ve
 
 ## Container
 
+The image is [devpossible/lanpossible](https://hub.docker.com/r/devpossible/lanpossible) on Docker
+Hub, for Linux amd64 and arm64.
+
 ```sh
 docker run -d --name lanpossible --restart unless-stopped \
   -p 127.0.0.1:8443:8443 -v lanpossible-data:/data \
